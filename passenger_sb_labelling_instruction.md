@@ -36,18 +36,16 @@ This will be used when the waist belt of the passenger is not visible. This is u
 
 #### DETECTED_MULTIPLE_PASSENGER
 
-When the green bounding box is detecting multiple passengers during the alert.
+Multiple passengers present 
 *Video examples given below are of driver seatbelt case , Because passenger seatbelt examples are not available . 
 
 * https://analytics-kpis.netradyne.com/video?aaid=88d517c4-7652-431a-9972-55aff5d180dd
 
-#### DETECTED_WRONG_PASSENGER
-If Multiple passengers present then bonding box should be on passenger close to passenger window. If bounding box is on other passenger then this tag should be used. 
+
 
 #### NIGHT
 When the Infrared Lights are on. This can be determined by a purple light that’s reflected on the driver or in the vehicle. 
-#### DARK_FRAME
-Video is dark . Not able to see seatbelt beacuse of darkness 
+
 
 #### PASSENGER_STANDING
 When passenger is standing in the vehicle
@@ -182,4 +180,5 @@ Passenger is not present. Wrongly detecting passenger box on 'passenger seat'. H
 * https://analytics-kpis.netradyne.com/video?avid=4c778aed-876f-46c8-9e4d-5f109533267e :Day
 * https://analytics-kpis.netradyne.com/video?avid=2016d957-af81-4170-992c-c332f3bc432c :Day
 
-
+#### DETECTED_WRONG_PASSENGER
+If Multiple passengers present then bonding box should be on passenger close to passenger window. If bounding box is on other passenger then this tag should be used. 
