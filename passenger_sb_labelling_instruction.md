@@ -37,7 +37,6 @@ This will be used when the waist belt of the passenger is not visible. This is u
 #### DETECTED_MULTIPLE_PASSENGER
 
 Multiple passengers present 
-*Video examples given below are of driver seatbelt case , Because passenger seatbelt examples are not available . 
 
 * https://analytics-kpis.netradyne.com/video?aaid=88d517c4-7652-431a-9972-55aff5d180dd
 
