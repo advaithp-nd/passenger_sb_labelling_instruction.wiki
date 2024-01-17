@@ -41,10 +41,12 @@ When the green bounding box is detecting multiple passengers during the alert.
 
 * https://analytics-kpis.netradyne.com/video?aaid=88d517c4-7652-431a-9972-55aff5d180dd
 
-#### 
+#### DETECTED_WRONG_PASSENGER
 
 #### NIGHT
 When the Infrared Lights are on. This can be determined by a purple light that’s reflected on the driver or in the vehicle. 
+#### DARK_FRAME
+Video is dark . Not able to see seatbelt beacuse of darkness 
 
 #### PASSENGER_STANDING
 When passenger is standing in the vehicle
@@ -161,10 +163,10 @@ In these cases, the labelers should also add additional tag indicating the seatb
 The alert start timestamp is outside the video duration interval. Tag as **InsufficientContext**.
 * https://analytics-kpis.netradyne.com/video?aaid=4f751af9-5731-43ce-a22c-420728b7c6ec
 
-#### PASSENGER_NOT_PRESENT_PASSENGER_SEAT_EMPTY
+#### PASSENGER_SEAT_EMPTY
 Passenger is not present. Wrongly detecting passenger box on 'passenger seat'. No objects present in passenger seat .  
 
-#### PASSENGER_NOT_PRESENT_HOODIE_PRESENT_IN_PASSENGER_SEAT
+#### SEAT_EMPTY_WITH_HOODIE
 Passenger is not present. Wrongly detecting passenger box on 'passenger seat'. Hoodie is on passenger seat . Hoodie is placed on passenger seat sunch a way that it looks similar to person wearing hoodie . 
 * https://analytics-kpis.netradyne.com/video?avid=968a75f4-6b38-4cd7-806a-292155a91ce7 :Day
 * https://analytics-kpis.netradyne.com/video?avid=961d8f61-22f7-40e8-a1c6-9f562e0e8166 :IR 
@@ -172,7 +174,7 @@ Passenger is not present. Wrongly detecting passenger box on 'passenger seat'. H
 * https://analytics-kpis.netradyne.com/video?avid=08f47e48-1000-45e9-a4c0-e02e39363a2f  :IR 
 
 
-#### PASSENGER_NOT_PRESENT_OTHER_OBEJCTS_PRESENT_IN_PASSENGER_SEAT
+#### SEAT_EMPTY_WITH_OTHER_OBEJCTS
 Passenger is not present. Wrongly detecting passenger box on 'passenger seat'. Hoodie is on passenger seat . 
 * https://analytics-kpis.netradyne.com/video?avid=2aeb43ee-d5b0-4997-91f6-3efe19bad446 :IR 
 * https://analytics-kpis.netradyne.com/video?avid=e4b38535-9981-4fc5-a1c1-58c5dc3e449a :IR 
